@@ -1,0 +1,2 @@
+comment "PerlPowerTools are included with Autotools"
+    depends on BUILD_AUTOTOOLS
